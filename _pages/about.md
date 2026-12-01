@@ -9,34 +9,36 @@ profile:
   image: Yerly_perfil.png
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>CCM &bull; Morelia, México</p>
+    <p>CCM &bull; Morelia, Mexico</p>
 
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false
+
+social: true
 
 announcements:
-  enabled: false # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
+  scrollable: true
+  limit: 5
 
 latest_posts:
   enabled: false
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  scrollable: true
+  limit: 3
 ---
 
-I am a PhD candidate in Mathematical Sciences at the Centro de Ciencias Matemáticas (CCM) of the Universidad Nacional Autónoma de México (UNAM). My research focuses on **Commutative Algebra** and **Singularity Theory**. 
+I am a PhD candidate in Mathematical Sciences at the Centro de Ciencias Matemáticas (CCM) of the Universidad Nacional Autónoma de México (UNAM). My research focuses on **Commutative Algebra** and **Singularity Theory**.
 
-Previously, I completed my Bachelor's (2015) and Master's degree (2019) in Mathematics at the Universidad Industrial de Santander (UIS) in Colombia, where I also worked as a university lecturer teaching fundamental courses in calculus and linear algebra, and collaborated extensively with the Regional Mathematics Olympiads.
+Previously, I completed my Bachelor's degree (2015) and Master's degree (2019) in Mathematics at the Universidad Industrial de Santander (UIS) in Colombia, where I also worked as a university lecturer teaching fundamental courses in calculus and linear algebra, and collaborated extensively with the Regional Mathematics Olympiads.
 
-Feel free to explore my research [publications](https://yerlysoler.github.io/publications/), teaching background, and academic activities using the menu above. 
+Feel free to explore my research [publications](https://yerlysoler.github.io/publications/), teaching background, and academic activities using the menu above.
 
+### Upcoming Talks
 
-### Próximas pláticas
+- **Seminar on Commutative Algebra and Algebraic Geometry** — November 12, 2026.  
+  CIMAT, Guanajuato, Mexico.
 
-- **Seminario de Álgebra Conmutativa y Geometría Algebraica** — 12/nov/2026.  
-  CIMAT, Guanajuato.
-- **[Seminario Chichimeca](https://sites.google.com/view/moreliaotoo2026/inicio)** — 20/nov/2026.  
-  CCM, Morelia.
-- **[Conferencias en Geometría Algebraica](https://drive.matmor.unam.mx/s/xbWaNwcWmYgyQ9y/preview)** — 30/nov - 3/dec 2026.  
-  CCM, Morelia.
+- **[Chichimeca Algebra Seminar](https://sites.google.com/view/moreliaotoo2026/inicio)** — November 20, 2026.  
+  CCM, Morelia, Mexico.
+
+- **[Conferences in Algebraic Geometry 2026](https://drive.matmor.unam.mx/s/xbWaNwcWmYgyQ9y/preview)** — November 30–December 3, 2026.  
+  CCM, Morelia, Mexico.
