@@ -8,30 +8,32 @@ nav_order: 6
 
 ## 2026
 
+*Conferences in Algebraic Geometry 2026*  
+CCM, Morelia, Mexico  
+November 30–December 3, 2026 · Talk  
+[Event website](https://drive.matmor.unam.mx/s/xbWaNwcWmYgyQ9y/preview)
+
+*Chichimeca Algebra Seminar*  
+CCM, Morelia, Mexico  
+November 20–21, 2026 · Talk  
+[Event website](https://sites.google.com/view/moreliaotoo2026/inicio)
+
+*Seminar on Commutative Algebra and Algebraic Geometry*  
+CIMAT, Guanajuato, Mexico  
+November 12, 2026 · Talk
+
 **De vuelta a Tjurina y Yau: invariantes de orden superior**  
 *59th National Congress of the SMM*  
 Apizaco, Mexico  
 October 19–23, 2026 · Talk
 
-*19th International Workshop on Real and Complex Singularities*  
-São Carlos, Brazil  
-July 12–17, 2026 · Poster
-
 *Mexican Meeting on Singularities (ESME)*  
 Morelia, Mexico  
 August 3–7, 2026 · Talk
 
-*Seminar on Commutative Algebra and Algebraic Geometry, CIMAT*  
-Guanajuato, Mexico  
-November 12, 2026 · Talk
-
-*Chichimeca Algebra Seminar*  
-Morelia, Mexico  
-November 20–21, 2026 · Talk
-
-*Conferences in Algebraic Geometry 2026*  
-Morelia, Mexico  
-November 30–December 3, 2026 · Talk
+*19th International Workshop on Real and Complex Singularities*  
+São Carlos, Brazil  
+July 12–17, 2026 · Poster
 
 
 ## 2019
