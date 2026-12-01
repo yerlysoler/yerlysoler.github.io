@@ -6,28 +6,25 @@ nav: true
 nav_order: 6
 ---
 
-## 2024
+## 2026
 
-### Título de la charla
+**De vuelta a Tjurina y Yau: invariantes de orden superior**  
+*59 Congreso Nacional de la SMM* · Morelia, México
 
-**Evento** · Lugar
-
-Descripción breve de la charla.
+**Otra charla de 2026**  
+*Evento* · Lugar
 
 
 ## 2025
 
-### Título de la charla
-
-**Evento** · Lugar
-
-Descripción breve de la charla.
+**Título de la charla**  
+*Evento* · Lugar
 
 
-## 2026
+## 2024
 
-### De vuelta a Tjurina y Yau: invariantes de orden superior
+**Título de la charla**  
+*Evento* · Lugar
 
-**59 Congreso Nacional de la SMM** · Morelia, México
-
-Descripción breve de la charla.
+**Otra charla**  
+*Evento* · Lugar
